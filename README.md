@@ -17,6 +17,8 @@
 
 ⭐ = solved · ☆ = not yet
 
+## Setup
+
 Put your session cookie (browser devtools → Cookies → `session`) in `cookie.txt`.
 
 ```sh
