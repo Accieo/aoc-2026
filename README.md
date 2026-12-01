@@ -2,7 +2,7 @@
 
 | Day | Solution | Part 1 | Part 2 |
 |:---:|:---------|:------:|:------:|
-| 1  | [day01.py](https://github.com/Accieo/aoc-2026/blob/main/days/day01.py) | ☆ | ☆ |
+| 1  | [day01.py](https://github.com/Accieo/aoc-2026/blob/main/days/day01.py) | ⭐ | ⭐ |
 | 2  | [day02.py](https://github.com/Accieo/aoc-2026/blob/main/days/day02.py) | ☆ | ☆ |
 | 3  | [day03.py](https://github.com/Accieo/aoc-2026/blob/main/days/day03.py) | ☆ | ☆ |
 | 4  | [day04.py](https://github.com/Accieo/aoc-2026/blob/main/days/day04.py) | ☆ | ☆ |
