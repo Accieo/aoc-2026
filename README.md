@@ -22,30 +22,30 @@
 Put your session cookie (browser devtools → Cookies → `session`) in `cookie.txt`.
 
 ```sh
-./new-day.sh 1
+make new          # today's day (or: make new DAY=1)
 ```
 
-Paste the example from the puzzle into `files/example/day01.txt`.
+Paste the example from the puzzle into `files/example/dayNN.txt`.
+
+`DAY` defaults to today's date; pass `DAY=n` for any other day.
 
 ## Run
 
 ```sh
-uv run days/day01.py
+make run          # or: make run DAY=1
 ```
 
 ## Test
 
-Each day has `test_example_*` and `test_input_*` tests; pick with `-k`.
+Each day has `test_example_*` and `test_input_*` tests; filter with `K`.
 
 ```sh
-uv run -m unittest days/day01.py                   # day 1, example + input
-uv run -m unittest days/day01.py -k example        # day 1, example only
-uv run -m unittest days/day01.py -k input          # day 1, input only
-uv run -m unittest days/day01.py -k example_part1  # one test
+make test                     # today, example + input
+make test K=example           # today, example only
+make test K=input             # today, input only
+make test DAY=1 K=example_part1   # one test
 
-uv run -m unittest discover -s days -p "day*.py"              # all days
-uv run -m unittest discover -s days -p "day*.py" -k example   # all days, example only
-uv run -m unittest discover -s days -p "day*.py" -k input     # all days, input only
-
-uv run -m unittest discover -s days -p "day*.py" -v           # -v lists every test
+make test-all                 # all days (lists every test)
+make test-all K=example       # all days, example only
+make test-all K=input         # all days, input only
 ```
