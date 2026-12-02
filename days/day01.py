@@ -3,12 +3,12 @@ from collections import Counter
 from math import prod
 from pathlib import Path
 
-DAY = Path(__file__).stem  # "day01"
+DAY = Path(__file__).stem
 ROOT = Path(__file__).parent.parent
 
 
-def read(kind: str) -> str:
-    return (ROOT / f"files/{kind}/{DAY}.txt").read_text()
+def read(kind: str, suffix: str = "") -> str:
+    return (ROOT / f"files/{kind}/{DAY}{suffix}.txt").read_text()
 
 
 def part1(data: str):
@@ -23,10 +23,14 @@ def part2(data: str):
 
 class Test(unittest.TestCase):
     def test_example_part1(self):
-        self.assertEqual(part1(read("example")), 186276)
+        for suffix, expected in [("", 186276)]:
+            with self.subTest(example=suffix):
+                self.assertEqual(part1(read("example", suffix)), expected)
 
     def test_example_part2(self):
-        self.assertEqual(part2(read("example")), 193050)
+        for suffix, expected in [("", 193050)]:
+            with self.subTest(example=suffix):
+                self.assertEqual(part2(read("example", suffix)), expected)
 
     def test_input_part1(self):
         self.assertEqual(part1(read("input")), 108962172)

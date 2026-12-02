@@ -2,4 +2,5 @@ __pycache__/
 cookie.txt
 # AoC asks people not to publish their puzzle inputs
 files/input/*
+files/example/*
 !files/input/.gitkeep
